@@ -1,0 +1,16 @@
+## Interface: 30403
+## Title: Paladin Buffs
+## Title-ruRU: Паладинские бафы
+## Notes: Automatic paladin buffs for dungeon groups: applies blessings by LFG role / talents, keeps the right aura up. /pb for commands.
+## Notes-ruRU: Авто-бафы паладина для групп в подземельях: благословения по роли из поиска подземелий/талентам, нужная аура. Команды - /pb.
+## Author: befouler48
+## Version: 1.0.0
+## SavedVariables: PB_Config PB_Overrides
+## X-Chat-Name: PaladinBuffs
+## X-Chat-Name-ruRU: Паладинские бафы
+
+interface PaladinBuffs/config.lua
+interface PaladinBuffs/locale.lua
+interface PaladinBuffs/roles.lua
+interface PaladinBuffs/ui.lua
+interface PaladinBuffs/init.lua
